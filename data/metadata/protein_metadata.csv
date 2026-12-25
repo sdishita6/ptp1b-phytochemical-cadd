@@ -1,0 +1,2 @@
+PDB_ID,Protein,Organism,Chain,Experimental_Method,Resolution_A,Co_crystallised_Ligand,Source
+1BZC,PTP1B catalytic domain,Homo sapiens,A,X-ray diffraction,2.35,TPI,https://www.rcsb.org/structure/1BZC
