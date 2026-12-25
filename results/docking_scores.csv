@@ -1,0 +1,5 @@
+Compound,Target,PDB_ID,Binding_Site,Best_Vina_Score_kcal_mol,Exhaustiveness,Num_Modes,Random_Seed
+Vitexin,PTP1B,1BZC,Catalytic_active_site,-7.017,32,10,20261227
+Puerarin,PTP1B,1BZC,Catalytic_active_site,-7.827,32,10,20261228
+Phloridzin,PTP1B,1BZC,Catalytic_active_site,-7.027,32,10,20261229
+Daidzein,PTP1B,1BZC,Catalytic_active_site,-8.275,32,10,20261230
