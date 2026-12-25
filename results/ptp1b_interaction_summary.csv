@@ -1,0 +1,24 @@
+import pandas as pd
+from pathlib import Path
+
+data = [
+    ["Vitexin", 2, 4, 1, 1, 0],
+    ["Puerarin", 5, 5, 2, 0, 0],
+    ["Phloridzin", 6, 4, 0, 0, 0],
+    ["Daidzein", 5, 4, 2, 0, 0]
+]
+
+columns = [
+    "Compound",
+    "Hydrophobic_Interactions",
+    "Hydrogen_Bonds",
+    "Pi_Stacking",
+    "Pi_Cation",
+    "Verified_Salt_Bridges"
+]
+
+df = pd.DataFrame(data, columns=columns)
+df.to_csv("/content/ptp1b_interaction_summary.csv", index=False)
+
+print(df.to_string(index=False))
+print("\nSaved: /content/ptp1b_interaction_summary.csv")
