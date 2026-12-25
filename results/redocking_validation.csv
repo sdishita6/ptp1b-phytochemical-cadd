@@ -1,0 +1,10 @@
+Metric,Value,Unit
+PDB_ID,1BZC,
+Reference_Ligand,TPI,
+Docking_Software,AutoDock Vina,
+Best_Docking_Score,-8.841,kcal/mol
+Direct_RMSD,2.266,Angstrom
+Symmetry_Corrected_RMSD,2.201,Angstrom
+Crystal_CYS215_SG_Distance,3.006,Angstrom
+Redocked_CYS215_SG_Distance,2.971,Angstrom
+Visual_Overlap,Partial,
