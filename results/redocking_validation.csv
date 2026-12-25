@@ -10,3 +10,4 @@ Redocked_CYS215_SG_Distance,2.971,Angstrom
 Visual_Overlap,Partial,
 Second_Run_Best_Score,-8.789,kcal/mol
 Second_Run_Direct_RMSD,2.200,Angstrom
+Validation_Status,Preliminary_repeatable_but_RMSD_above_2A,
