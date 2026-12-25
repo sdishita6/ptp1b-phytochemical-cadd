@@ -1,0 +1,5 @@
+Compound_Name,PubChem_CID,Molecular_Formula,Atom_Count,3D_Coordinates,Initial_File_Check
+Vitexin,5280441,C21H20O10,51,Present,Passed
+Puerarin,5281807,C21H20O9,50,Present,Passed
+Phloridzin,6072,C21H24O10,55,Present,Passed
+Daidzein,5281708,C15H10O4,29,Present,Passed
