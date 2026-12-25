@@ -8,3 +8,5 @@ Symmetry_Corrected_RMSD,2.201,Angstrom
 Crystal_CYS215_SG_Distance,3.006,Angstrom
 Redocked_CYS215_SG_Distance,2.971,Angstrom
 Visual_Overlap,Partial,
+Second_Run_Best_Score,-8.789,kcal/mol
+Second_Run_Direct_RMSD,2.200,Angstrom
