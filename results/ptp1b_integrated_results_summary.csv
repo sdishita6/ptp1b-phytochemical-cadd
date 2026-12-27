@@ -1,0 +1,5 @@
+Compound,PTP1B_Active_Site_Docking_Score_kcal_mol,Hydrophobic_Interaction_Records,Hydrogen_Bond_Records,Pi_Stacking_Records,Pi_Cation_Records,Verified_Salt_Bridge_Records,Predicted_Intestinal_Absorption_percent,Predicted_hERG_II_Inhibitor,Predicted_Hepatotoxicity
+Vitexin,-7.017,2,4,1,1,0,51.46,Yes,No
+Puerarin,-7.827,5,5,2,0,0,56.704,Yes,Yes
+Phloridzin,-7.027,6,4,0,0,0,23.994,No,No
+Daidzein,-8.275,5,4,2,0,0,93.04,No,No
