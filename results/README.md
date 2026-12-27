@@ -1,16 +1,32 @@
 # Results
 
-This directory stores computational results generated during the PTP1B phytochemical CADD project.
+This directory contains the computational results
+generated during the PTP1B phytochemical study.
 
-## Planned Contents
+## Files
 
-- `docking/` — Molecular docking results and output files.
-- `interactions/` — Protein–ligand interaction analysis.
-- `admet/` — Predicted ADMET properties.
-- `molecular_dynamics/` — Molecular dynamics outputs, if performed.
+### 1. redocking_validation.csv
+Contains the AutoDock Vina redocking results for
+the co-crystallised reference ligand TPI from PDB 1BZC.
 
-## Reporting Standards
+The redocking RMSD was above 2 Å, indicating
+preliminary rather than complete validation.
 
-Results will include relevant parameters, software versions and input references to support reproducibility.
+### 2. ptp1b_interaction_summary.csv
+Summarises predicted protein-ligand interaction
+records identified using PLIP.
 
-No predicted result will be presented as experimentally confirmed biological activity.
+### 3. ptp1b_integrated_results_summary.csv
+Combines selected docking, interaction and ADMET
+prediction results for the four phytochemicals.
+
+### 4. admet/
+Contains individual pkCSM prediction reports and
+the comparative ADMET dataset.
+
+## Important Note
+
+All docking and ADMET results are computational
+predictions. They do not establish experimental
+PTP1B inhibition, biological efficacy or safety.
+Experimental validation is required.
