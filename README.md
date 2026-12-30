@@ -1,102 +1,141 @@
 # PTP1B Phytochemical CADD Research
 
-**A reproducible computational investigation of Indian medicinal plant-derived phytochemicals against human Protein Tyrosine Phosphatase 1B (PTP1B) for Type 2 Diabetes research.**
+### Computational Screening of Selected Phytochemicals against Human Protein Tyrosine Phosphatase 1B for Type 2 Diabetes Research
 
-## Project Overview
+**Research area:** Computational Biology | Computer-Aided Drug Design | Molecular Docking | Drug Discovery
 
-Type 2 Diabetes Mellitus (T2DM) is a major metabolic disorder associated with insulin resistance and impaired glucose regulation.
+---
 
-Protein Tyrosine Phosphatase 1B (PTP1B), encoded by the *PTPN1* gene, negatively regulates insulin signalling and is an important target in antidiabetic drug-discovery research.
+## 1. Project Overview
 
-This project investigates four selected phytochemicals associated with *Prosopis cineraria* through a computer-aided drug design (CADD) workflow.
+Type 2 Diabetes Mellitus (T2DM) is a metabolic disorder associated with insulin resistance and impaired glucose regulation.
 
-The study focuses on molecular docking, predicted protein–ligand interactions and computational ADMET evaluation.
+Protein Tyrosine Phosphatase 1B (PTP1B), encoded by the *PTPN1* gene, is a negative regulator of insulin signalling and an important molecular target in antidiabetic drug-discovery research.
 
-## Research Objectives
+This project investigates four selected phytochemicals in the context of Indian medicinal plant-derived compounds, with *Prosopis cineraria* as the botanical research context.
 
-- Investigate selected plant-derived phytochemicals against human PTP1B.
-- Prepare the protein and ligand structures for molecular docking.
-- Evaluate the docking protocol through reference-ligand redocking.
-- Analyse predicted protein–ligand interactions.
-- Compare computational ADMET predictions.
-- Identify candidates for future experimental investigation.
+A computer-aided drug design (CADD) workflow was used to investigate their predicted interactions with human PTP1B and compare their computational ADMET profiles.
 
-## Research Target
+The study combines molecular docking, protein–ligand interaction analysis and in-silico ADMET prediction.
+
+## 2. Research Objectives
+
+- Investigate selected phytochemicals against human PTP1B.
+- Retrieve and prepare protein and ligand structures.
+- Evaluate the docking protocol using reference-ligand redocking.
+- Compare predicted protein–ligand interaction patterns.
+- Evaluate computational absorption, distribution, metabolism and toxicity-related properties.
+- Identify compounds that warrant further structural and experimental investigation.
+
+## 3. Research Target
 
 | Parameter | Description |
 |---|---|
-| Disease | Type 2 Diabetes Mellitus |
+| Disease context | Type 2 Diabetes Mellitus |
 | Protein target | Human PTP1B |
 | Gene | PTPN1 |
 | Protein structure | PDB: 1BZC |
 | Protein chain | A |
 | Reference ligand | TPI |
-| Compound source | *Prosopis cineraria* |
-| Research approach | Computer-Aided Drug Design |
+| Botanical research context | *Prosopis cineraria* |
+| Approach | Computer-Aided Drug Design |
 
-## Selected Phytochemicals
+## 4. Selected Phytochemicals
+
+Four compounds were selected for comparative computational screening:
 
 1. Vitexin
 2. Puerarin
 3. Phloridzin
 4. Daidzein
 
-## Computational Workflow
+Their molecular structures were retrieved from PubChem and included in the project dataset.
 
-1. Literature review and phytochemical selection
-2. Protein structure retrieval from RCSB PDB
-3. Ligand retrieval from PubChem
-4. Protein and ligand preparation
-5. Reference-ligand redocking validation
-6. Active-site molecular docking using AutoDock Vina
-7. Protein–ligand interaction analysis using PLIP
-8. ADMET prediction using pkCSM
-9. Comparative results analysis and documentation
+**Note:** The botanical occurrence and provenance of each compound should be supported by individual literature references; selection in this computational dataset alone does not establish their presence in the plant.
 
-## Preliminary Molecular Docking Results
+## 5. Computational Workflow
 
-| Compound | Best predicted docking score (kcal/mol) |
+The study follows the following workflow:
+
+1. Literature review and compound selection.
+2. Retrieval of the human PTP1B structure from RCSB PDB.
+3. Retrieval of phytochemical structures from PubChem.
+4. Protein and ligand structure preparation.
+5. Reference-ligand redocking assessment using TPI.
+6. Molecular docking against the PTP1B catalytic active site.
+7. Protein–ligand interaction analysis using PLIP.
+8. ADMET prediction using pkCSM.
+9. Comparative analysis and scientific documentation.
+
+## 6. Molecular Docking Results
+
+Molecular docking was performed using AutoDock Vina.
+
+| Compound | Best Vina Score (kcal/mol) |
 |---|---:|
 | Daidzein | -8.275 |
 | Puerarin | -7.827 |
 | Phloridzin | -7.027 |
 | Vitexin | -7.017 |
 
-Daidzein produced the most negative predicted docking score among the four compounds.
+Daidzein produced the most negative predicted docking score, followed by Puerarin.
 
-These values are computational docking scores and should not be interpreted as experimentally measured binding affinities or inhibitory activities.
+These scores indicate differences in predicted docking favourability under the computational protocol. They are not experimentally measured binding affinities and do not establish enzyme inhibition.
 
-## Redocking Validation
+### Docking Score Comparison
 
-The co-crystallised reference ligand TPI from PDB structure 1BZC was used to evaluate the docking protocol.
+![PTP1B Docking Score Comparison](figures/docking_score_comparison.png)
 
-- Best docking score: -8.841 kcal/mol
-- Symmetry-corrected RMSD: 2.201 Å
-- Visual overlap: Partial
-- Validation status: Preliminary; RMSD remained above the commonly used 2 Å heuristic.
+## 7. Reference-Ligand Redocking Assessment
 
-Therefore, the docking protocol requires further optimisation and validation before stronger conclusions can be drawn.
+The co-crystallised reference ligand TPI from PDB structure 1BZC was used for redocking assessment.
 
-## Protein–Ligand Interaction Analysis
+| Parameter | Result |
+|---|---:|
+| Best docking score | -8.841 kcal/mol |
+| Direct RMSD | 2.266 Å |
+| Symmetry-corrected RMSD | 2.201 Å |
+| Crystal CYS215 SG distance | 3.006 Å |
+| Redocked CYS215 SG distance | 2.971 Å |
+| Visual overlap | Partial |
 
-Predicted interactions were analysed using PLIP.
+The symmetry-corrected RMSD was slightly above the commonly used 2 Å pose-recovery heuristic.
 
-The interaction categories included:
+The results suggest preliminary repeatability, but the pose-recovery assessment is not sufficient to claim successful validation. Further examination of receptor preparation, ligand atom mapping, grid placement and structural alignment is required.
+
+## 8. Protein–Ligand Interaction Analysis
+
+Protein–ligand interaction records were analysed using PLIP.
+
+The investigated interaction categories included:
 
 - Hydrogen bonds
 - Hydrophobic interactions
 - Pi-stacking interactions
 - Pi-cation interactions
 
-The interaction summary is available in `results/ptp1b_interaction_summary.csv`.
+The comparative records are summarised below.
 
-These are computationally identified interaction records, not experimentally confirmed molecular interactions.
+| Compound | H-bonds | Hydrophobic | Pi-stacking | Pi-cation |
+|---|---:|---:|---:|---:|
+| Vitexin | 4 | 2 | 1 | 1 |
+| Puerarin | 5 | 5 | 2 | 0 |
+| Phloridzin | 4 | 6 | 0 | 0 |
+| Daidzein | 4 | 5 | 2 | 0 |
 
-## ADMET Prediction
+Puerarin showed the highest recorded hydrogen-bond count, while Phloridzin showed the highest recorded hydrophobic interaction count.
+
+### Interaction Comparison
+
+![PTP1B Interaction Comparison](figures/interaction_comparison.png)
+
+These values represent computational interaction records and are not experimentally confirmed molecular interactions. Reproducibility requires verification against the corresponding docking poses and PLIP output files.
+
+## 9. ADMET Prediction
 
 The four compounds were evaluated using the pkCSM platform.
 
-The analysis included predicted:
+The analysis included:
 
 - Molecular and physicochemical properties
 - Intestinal absorption
@@ -104,38 +143,98 @@ The analysis included predicted:
 - CYP enzyme interactions
 - Toxicity-related endpoints
 
-Individual prediction reports and the comparative dataset are available in `results/admet/`.
+### Predicted Intestinal Absorption
 
-All ADMET values are computational predictions and require experimental verification.
+| Compound | Predicted Absorption |
+|---|---:|
+| Daidzein | 93.04% |
+| Puerarin | 56.70% |
+| Vitexin | 51.46% |
+| Phloridzin | 23.99% |
 
-## Tools and Resources
+Daidzein showed the highest predicted intestinal absorption among the four compounds.
+
+### ADMET Comparison
+
+![Predicted Intestinal Absorption](figures/admet_absorption_comparison.png)
+
+Puerarin showed positive pkCSM predictions for hERG II inhibition and hepatotoxicity. Vitexin showed a positive hERG II inhibition prediction.
+
+These are computational predictions, not experimentally established safety findings.
+
+The comparative dataset and individual prediction reports are available in `results/admet/`.
+
+## 10. Tools and Resources
 
 | Tool / Database | Application |
 |---|---|
 | RCSB PDB | Protein structure retrieval |
 | PubChem | Ligand structure retrieval |
-| RDKit | Molecular processing and optimisation |
-| Meeko | Protein and ligand preparation |
+| RDKit | Molecular processing |
+| Meeko | Structure preparation for docking |
 | AutoDock Vina | Molecular docking |
 | PLIP | Protein–ligand interaction analysis |
 | PyMOL | Molecular visualisation |
 | pkCSM | ADMET prediction |
 | SwissADME | Physicochemical and ADME analysis |
-| Python | Data processing and analysis |
+| Python | Data processing and visualisation |
 
-## Repository Structure
+## 11. Repository Structure
 
 ```text
 ptp1b-phytochemical-cadd/
 │
 ├── data/
 │   ├── raw/
-│   ├── metadata/
-│   └── processed/
+│   └── metadata/
 │
-├── scripts/
+├── docs/
+│   ├── scientific_discussion.md
+│   └── README.md
+│
+├── figures/
+│   ├── docking_score_comparison.png
+│   ├── interaction_comparison.png
+│   └── admet_absorption_comparison.png
+│
+├── references/
+│
 ├── results/
 │   ├── admet/
-│   ├── redocking_validation.csv
+│   ├── docking_scores.csv
 │   ├── ptp1b_interaction_summary.csv
-│   └── ptp1b_integrated
+│   ├── ptp1b_integrated_results_summary.csv
+│   └── redocking_validation.csv
+│
+├── scripts/
+│
+└── README.md
+```
+
+## 12. Study Limitations
+
+- Docking scores do not establish experimental binding affinity or enzyme inhibition.
+- Reference-ligand redocking RMSD remained slightly above 2 Å.
+- Interaction records require verification against original docking poses and PLIP outputs.
+- ADMET results are computational predictions.
+- No experimental PTP1B enzyme inhibition assay was performed.
+- No cellular or in-vivo validation was conducted.
+
+## 13. Future Scope
+
+Future investigations may include:
+
+- Improved reference-ligand redocking validation.
+- Verification of protein–ligand interaction records.
+- Molecular dynamics simulations.
+- Additional binding-energy analysis.
+- Experimental PTP1B enzyme inhibition assays.
+- Further biological evaluation of promising compounds.
+
+## 14. Research Significance
+
+This project demonstrates an integrated computational workflow for comparative screening of selected phytochemicals against human PTP1B.
+
+It combines molecular structure processing, molecular docking, predicted protein–ligand interaction analysis and computational ADMET evaluation to establish a starting point for further drug-discovery investigation.
+
+**All findings are computational and hypothesis-generating; experimental studies are required to establish biological activity and safety.**
