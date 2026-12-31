@@ -86,22 +86,58 @@ These scores indicate differences in predicted docking favourability under the c
 
 ![PTP1B Docking Score Comparison](figures/docking_score_comparison.png)
 
-## 7. Reference-Ligand Redocking Assessment
+## 7. Reference-Ligand Redocking Validation
 
-The co-crystallised reference ligand TPI from PDB structure 1BZC was used for redocking assessment.
+The co-crystallised reference ligand TPI from PDB structure 1BZC
+was used to evaluate the pose-reproduction performance of the
+AutoDock Vina docking workflow.
+
+### Validation Parameters
 
 | Parameter | Result |
 |---|---:|
-| Best docking score | -8.841 kcal/mol |
-| Direct RMSD | 2.266 Å |
-| Symmetry-corrected RMSD | 2.201 Å |
-| Crystal CYS215 SG distance | 3.006 Å |
-| Redocked CYS215 SG distance | 2.971 Å |
-| Visual overlap | Partial |
+| Target | Human PTP1B |
+| PDB structure | 1BZC |
+| Reference ligand | TPI |
+| Software | AutoDock Vina 1.2.5 |
+| Scoring function | Vina |
+| Exhaustiveness | 32 |
+| Best Vina score | -9.090 kcal/mol |
+| Heavy atoms compared | 29 |
+| Direct redocking RMSD | 1.544 Å |
+| Pose-reproduction benchmark | 2.0 Å |
 
-The symmetry-corrected RMSD was slightly above the commonly used 2 Å pose-recovery heuristic.
+### Interpretation
 
-The results suggest preliminary repeatability, but the pose-recovery assessment is not sufficient to claim successful validation. Further examination of receptor preparation, ligand atom mapping, grid placement and structural alignment is required.
+The redocked TPI pose showed a direct heavy-atom RMSD of 1.544 Å
+relative to the crystal-bound reference coordinates. This is below
+the commonly used 2.0 Å pose-reproduction benchmark.
+
+The result supports reproduction of the reference ligand pose
+within this particular PTP1B structure and docking setup.
+
+The Vina score is a computational scoring estimate, not an
+experimentally measured binding affinity.
+
+### Structural Visualisation
+
+An interactive 3D overlay of the crystal-bound and redocked TPI
+poses is available here:
+
+[View Interactive TPI Redocking Overlay](figures/TPI_redocking_overlay.html)
+
+### Validation Files
+
+Detailed parameters, results and computational records are available in:
+
+- `results/redocking/TPI_redocking_validation.csv`
+- `results/redocking/TPI_redocking_validation_report.md`
+- `results/redocking/TPI_redocking.log`
+- `results/redocking/TPI_redocked.pdbqt`
+
+This assessment validates one reference ligand in one protein
+structure. It does not establish the reliability of every ligand
+docking result or experimental biological activity.
 
 ## 8. Protein–Ligand Interaction Analysis
 
@@ -174,7 +210,7 @@ The comparative dataset and individual prediction reports are available in `resu
 | Meeko | Structure preparation for docking |
 | AutoDock Vina | Molecular docking |
 | PLIP | Protein–ligand interaction analysis |
-| PyMOL | Molecular visualisation |
+| py3Dmol | Interactive molecular visualisation |
 | pkCSM | ADMET prediction |
 | SwissADME | Physicochemical and ADME analysis |
 | Python | Data processing and visualisation |
@@ -214,7 +250,7 @@ ptp1b-phytochemical-cadd/
 ## 12. Study Limitations
 
 - Docking scores do not establish experimental binding affinity or enzyme inhibition.
-- Reference-ligand redocking RMSD remained slightly above 2 Å.
+- Reference-ligand redocking validation was performed using one reference ligand and one protein structure; broader validation is still required.
 - Interaction records require verification against original docking poses and PLIP outputs.
 - ADMET results are computational predictions.
 - No experimental PTP1B enzyme inhibition assay was performed.
