@@ -1,0 +1,2 @@
+Ligand,Target,PDB_ID,Software,Scoring_Function,Exhaustiveness,Random_Seed,Best_Vina_Score_kcal_mol,Heavy_Atoms,Redocking_RMSD_A,RMSD_Benchmark_A,Validation_Status
+TPI,PTP1B,1BZC,AutoDock Vina 1.2.5,Vina,32,20261231,-9.09,29,1.544,2.0,Below_2A_pose_reproduction
