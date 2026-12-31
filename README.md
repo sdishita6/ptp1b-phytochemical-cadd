@@ -217,35 +217,31 @@ The comparative dataset and individual prediction reports are available in `resu
 
 ## 11. Repository Structure
 
-```text
-ptp1b-phytochemical-cadd/
-│
-├── data/
-│   ├── raw/
-│   └── metadata/
-│
-├── docs/
-│   ├── scientific_discussion.md
-│   └── README.md
-│
-├── figures/
-│   ├── docking_score_comparison.png
-│   ├── interaction_comparison.png
-│   └── admet_absorption_comparison.png
-│
-├── references/
-│
-├── results/
-│   ├── admet/
-│   ├── docking_scores.csv
-│   ├── ptp1b_interaction_summary.csv
-│   ├── ptp1b_integrated_results_summary.csv
-│   └── redocking_validation.csv
-│
-├── scripts/
-│
-└── README.md
-```
+    ptp1b-phytochemical-cadd/
+    ├── data/
+    │   ├── raw/
+    │   │   ├── protein/
+    │   │   └── ligands/
+    │   ├── metadata/
+    │   └── processed/
+    │       ├── ligand_input_copies/
+    │       └── docked_poses/
+    ├── docs/
+    │   └── scientific_discussion.md
+    ├── figures/
+    │   ├── docking_score_comparison.png
+    │   ├── interaction_comparison.png
+    │   ├── admet_absorption_comparison.png
+    │   └── TPI_redocking_overlay.html
+    ├── references/
+    ├── results/
+    │   ├── admet/
+    │   ├── redocking/
+    │   ├── docking_scores.csv
+    │   ├── ptp1b_interaction_summary.csv
+    │   └── ptp1b_integrated_results_summary.csv
+    ├── scripts/
+    └── README.md
 
 ## 12. Study Limitations
 
